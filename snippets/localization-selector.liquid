@@ -1,0 +1,76 @@
+{%- comment -%}
+----------------------------------------------------------------------------------------------------------------------
+LOCALIZATION SELECTOR COMPONENT
+----------------------------------------------------------------------------------------------------------------------
+
+This component renders a selector for a localization component (either country or locale).
+
+********************************************
+Supported variables
+********************************************
+
+* type: can be either "country" or "locale" (required)
+* show_country_name: for type "country", if set to true the country name is shown
+* show_country_flag: for type "country", if set to true the country flag is shown
+* id_prefix: an option to help dissociate the ID in case this is included several times in the same section
+{%- endcomment -%}
+
+{%- capture localization_form_id -%}localization-form-{{ id_prefix }}-{{ section.id }}-{{ type }}{%- endcapture -%}
+{%- capture localization_popover_id -%}popover-localization-{{ id_prefix }}-{{ section.id }}-{{ type }}{%- endcapture -%}
+
+{%- case type -%}
+  {%- when 'country' -%}
+    {%- comment -%}
+    ----------------------------------------------------------------------------------------------
+    COUNTRY SELECTOR
+    ----------------------------------------------------------------------------------------------
+    {%- endcomment -%}
+
+    <div class="relative">
+      <button type="button" class="localization-toggle heading link-faded" aria-controls="{{ localization_popover_id }}" aria-label="{{ 'general.localization.change_language_accessibility_text' | t | escape }}" aria-expanded="false">
+        Region
+        {%- render 'icon' with 'chevron-down' -%}
+      </button>
+
+      <x-popover id="{{ localization_popover_id }}" initial-focus="[aria-selected='true']" class="popover popover--{{ placement | default: 'bottom-start' }} color-scheme color-scheme--dialog">
+        <p class="h5" style="margin-bottom: 1.5rem;">Select your region</p>
+
+        <x-listbox class="popover__value-list">
+          <button type="button" onclick="event.preventDefault();window.location.href = 'https://poelle.ua/'" class="popover__value-option" role="option" aria-selected="false">
+            Ukraine
+          </button>
+          <button type="button" onclick="event.preventDefault();" class="popover__value-option" role="option" aria-selected="true" style="cursor: default;">
+            <span style="width: 10px; height: 2px; background-color: rgb(var(--text-color)); margin-right: 5px; display: inline-block; vertical-align: middle;"></span>
+            International
+          </button>
+        </x-listbox>
+      </x-popover>
+    </div>
+
+  {%- when 'locale' -%}
+    {%- comment -%}
+    ----------------------------------------------------------------------------------------------
+    LOCALE SELECTOR
+    ----------------------------------------------------------------------------------------------
+    {%- endcomment -%}
+
+    <div class="relative">
+      <button type="button" class="localization-toggle heading link-faded" aria-controls="{{ localization_popover_id }}" aria-label="{{ 'general.localization.change_language_accessibility_text' | t | escape }}" aria-expanded="false">
+        Region
+        {%- render 'icon' with 'chevron-down' -%}
+      </button>
+
+      <x-popover id="{{ localization_popover_id }}" initial-focus="[aria-selected='true']" class="popover popover--{{ placement | default: 'bottom-start' }} color-scheme color-scheme--dialog">
+        <p class="h4">Select your region</p>
+
+        <x-listbox class="popover__value-list">
+          <button type="button" onclick="event.preventDefault();window.location.href = 'https://poelle.ua/'" class="popover__value-option" role="option" aria-selected="false">
+            Ukraine
+          </button>
+          <button type="button" onclick="event.preventDefault();" class="popover__value-option" role="option" aria-selected="true">
+            International
+          </button>
+        </x-listbox>
+      </x-popover>
+    </div>
+{%- endcase -%}
