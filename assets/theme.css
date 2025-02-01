@@ -572,12 +572,15 @@ shopify-accelerated-checkout, shopify-accelerated-checkout-cart {
 
 .content-over-media:before {
   content: "";
-  background: rgba(0,0,0,0.5);
   border-radius: inherit;
   z-index: 1;
   pointer-events: none;
   position: absolute;
   inset: 0;
+}
+
+.collection-banner .content-over-media:before {
+  background: rgba(0,0,0,0.5);
 }
 
 .content-over-media > picture, .content-over-media > image-parallax picture {
