@@ -1,1 +1,177 @@
-{"sections":{"slideshow":{"type":"slideshow","blocks":{"video_cYVVMa":{"type":"video","settings":{"video":"shopify:\/\/files\/videos\/IMG_7681.MP4","mobile_video":"shopify:\/\/files\/videos\/IMG_7522.MP4","allow_sound":false,"subheading":"Aesthetics into everyday life","title":"BELONG TO YOURSELF, INSPIRE OTHERS","mobile_text_position":"place-self-center text-center","desktop_text_position":"sm:place-self-center sm:text-center","content_max_width":780,"button_1_text":"L’Art de Vivre Collection","button_1_link":"shopify:\/\/collections\/new-collection","button_1_style":"link","button_1_background":"#ffffff","button_1_text_color":"#000000","button_2_text":"","button_2_link":"","button_2_style":"outline","button_2_background":"#ffffff","button_2_text_color":"#000000","background":"","background_opacity":50,"text_color":"#ffffff","border_color":"","gradient_overlay":"linear-gradient(180deg, rgba(54, 54, 54, 0.2), rgba(4, 4, 4, 0.65) 100%)"}}},"block_order":["video_cYVVMa"],"settings":{"allow_transparent_header":true,"show_next_section_button":true,"media_size":"auto","show_initial_transition":false,"autoplay":true,"autoplay_pause_on_video":true,"cycle_speed":5,"background":"#000000","controls_color":"#ffffff"}},"featured-collections":{"type":"featured-collections","blocks":{"collection-1":{"type":"collection","settings":{"collection":"new-collection","products_count":4,"title":"","link_url":"","link_text":"View all"}}},"block_order":["collection-1"],"settings":{"color_scheme":"","separate_section_with_border":true,"hide_product_information":false,"stack_products":false,"products_per_row_mobile":"2","products_per_row_desktop":4,"horizontal_spacing_factor":1,"vertical_spacing_factor":1,"subheading":""}},"video_tR3iX3":{"type":"video","blocks":{"play_J7ciAA":{"type":"play","settings":{"icon_color":"#ffffff"}}},"block_order":["play_J7ciAA"],"settings":{"autoplay":false,"show_controls":true,"video_size":"auto","video":"shopify:\/\/files\/videos\/img_4806.mp4","external_video_url":"","poster":"shopify:\/\/shop_images\/cecilie-bag-450x253_e5d631b6-1583-454d-88c1-7c980f68bca5.png","text_color":"#ffffff"}},"multiple-media-with-text":{"type":"multiple-media-with-text","blocks":{"image-1":{"type":"image","settings":{"image":"shopify:\/\/shop_images\/3-3.png","rotation":0}},"image-2":{"type":"image","settings":{"image":"shopify:\/\/shop_images\/img_0256.jpg","rotation":0}}},"block_order":["image-1","image-2"],"settings":{"color_scheme":"","reveal_on_scroll":true,"separate_section_with_border":true,"media_position_desktop":"before_text","media_position_mobile":"before_text","media_layout":"overlap","media_alignment":"center","media_alignment_offset":0,"media_mobile_alignment_offset":0,"text_alignment":"center","subheading":"","title":"FW2024 Collection","content":"<p><strong>L’Art de Vivre <\/strong>is the French philosophy of being, rooted in the pursuit of harmony, attention to detail, and aesthetics in all its forms. French culture encourages not only the appreciation of beauty in museums but also the act of creating it in everyday life. These principles resonate deeply with the POELLE team, inspiring us to dedicate our new accessory collection to this art of seeing and crafting beauty in the world around us.<\/p>","button_1_text":"About us","button_1_link":"shopify:\/\/pages\/about-us","button_1_style":"solid","button_2_text":"","button_2_link":"","button_2_style":"solid"}},"newsletter":{"type":"newsletter","settings":{"color_scheme":"","separate_section_with_border":true,"image_size":"auto","subheading":"Keep me updated","title":"Get -10% subscribing to our Newsletter","content":"<p>Be the first to know about new arrivals, promotions and special offers and receive 10% percent off your first order<\/p>","button_text":"Subscribe","overlay_color":"#000000","overlay_opacity":0}}},"order":["slideshow","featured-collections","video_tR3iX3","multiple-media-with-text","newsletter"]}
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "slideshow": {
+      "type": "slideshow",
+      "blocks": {
+        "video_cYVVMa": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/IMG_7681.MP4",
+            "mobile_video": "shopify://files/videos/IMG_7522.MP4",
+            "allow_sound": false,
+            "subheading": "Aesthetics into everyday life",
+            "title": "BELONG TO YOURSELF, INSPIRE OTHERS",
+            "mobile_text_position": "place-self-center text-center",
+            "desktop_text_position": "sm:place-self-center sm:text-center",
+            "content_max_width": 780,
+            "button_1_text": "L’Art de Vivre Collection",
+            "button_1_link": "shopify://collections/new-collection",
+            "button_1_style": "link",
+            "button_1_background": "#ffffff",
+            "button_1_text_color": "#000000",
+            "button_2_text": "",
+            "button_2_link": "",
+            "button_2_style": "outline",
+            "button_2_background": "#ffffff",
+            "button_2_text_color": "#000000",
+            "background": "",
+            "background_opacity": 50,
+            "text_color": "#ffffff",
+            "border_color": "",
+            "gradient_overlay": "linear-gradient(180deg, rgba(54, 54, 54, 0.2), rgba(4, 4, 4, 0.65) 100%)"
+          }
+        }
+      },
+      "block_order": [
+        "video_cYVVMa"
+      ],
+      "settings": {
+        "allow_transparent_header": true,
+        "show_next_section_button": true,
+        "media_size": "auto",
+        "show_initial_transition": false,
+        "autoplay": true,
+        "autoplay_pause_on_video": true,
+        "cycle_speed": 5,
+        "background": "#000000",
+        "controls_color": "#ffffff"
+      }
+    },
+    "featured-collections": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection-1": {
+          "type": "collection",
+          "settings": {
+            "collection": "new-collection",
+            "products_count": 4,
+            "title": "Bestsellers",
+            "link_url": "",
+            "link_text": "View all"
+          }
+        }
+      },
+      "block_order": [
+        "collection-1"
+      ],
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": true,
+        "hide_product_information": false,
+        "stack_products": false,
+        "products_per_row_mobile": "2",
+        "products_per_row_desktop": 4,
+        "horizontal_spacing_factor": 1,
+        "vertical_spacing_factor": 1,
+        "subheading": ""
+      }
+    },
+    "video_tR3iX3": {
+      "type": "video",
+      "blocks": {
+        "play_J7ciAA": {
+          "type": "play",
+          "settings": {
+            "icon_color": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "play_J7ciAA"
+      ],
+      "settings": {
+        "autoplay": false,
+        "show_controls": true,
+        "video_size": "auto",
+        "video": "shopify://files/videos/img_4806.mp4",
+        "external_video_url": "",
+        "poster": "shopify://shop_images/cecilie-bag-450x253_e5d631b6-1583-454d-88c1-7c980f68bca5.png",
+        "text_color": "#ffffff"
+      }
+    },
+    "multiple-media-with-text": {
+      "type": "multiple-media-with-text",
+      "blocks": {
+        "image-1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/3-3.png",
+            "rotation": 0
+          }
+        },
+        "image-2": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/img_0256.jpg",
+            "rotation": 0
+          }
+        }
+      },
+      "block_order": [
+        "image-1",
+        "image-2"
+      ],
+      "settings": {
+        "color_scheme": "",
+        "reveal_on_scroll": true,
+        "separate_section_with_border": true,
+        "media_position_desktop": "before_text",
+        "media_position_mobile": "before_text",
+        "media_layout": "overlap",
+        "media_alignment": "center",
+        "media_alignment_offset": 0,
+        "media_mobile_alignment_offset": 0,
+        "text_alignment": "center",
+        "subheading": "",
+        "title": "FW2024 Collection",
+        "content": "<p><strong>L’Art de Vivre </strong>is the French philosophy of being, rooted in the pursuit of harmony, attention to detail, and aesthetics in all its forms. French culture encourages not only the appreciation of beauty in museums but also the act of creating it in everyday life. These principles resonate deeply with the POELLE team, inspiring us to dedicate our new accessory collection to this art of seeing and crafting beauty in the world around us.</p>",
+        "button_1_text": "About us",
+        "button_1_link": "shopify://pages/about-us",
+        "button_1_style": "solid",
+        "button_2_text": "",
+        "button_2_link": "",
+        "button_2_style": "solid"
+      }
+    },
+    "newsletter": {
+      "type": "newsletter",
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": true,
+        "image_size": "auto",
+        "subheading": "Keep me updated",
+        "title": "Get -10% subscribing to our Newsletter",
+        "content": "<p>Be the first to know about new arrivals, promotions and special offers and receive 10% percent off your first order</p>",
+        "button_text": "Subscribe",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0
+      }
+    }
+  },
+  "order": [
+    "slideshow",
+    "featured-collections",
+    "video_tR3iX3",
+    "multiple-media-with-text",
+    "newsletter"
+  ]
+}
