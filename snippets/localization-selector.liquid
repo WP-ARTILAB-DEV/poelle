@@ -64,12 +64,61 @@ Supported variables
         <p class="h4">Select your region</p>
 
         <x-listbox class="popover__value-list">
-          <button type="button" onclick="event.preventDefault();window.location.href = 'https://poelle.ua/'" class="popover__value-option" role="option" aria-selected="false">
-            Ukraine
-          </button>
-          <button type="button" onclick="event.preventDefault();" class="popover__value-option" role="option" aria-selected="true">
+          <a 
+            type="button" 
+            href="https://poelle-atelier.com/" 
+            onclick="if (window.location.href === this.href) event.preventDefault();"
+            class="popover__value-option" 
+            role="option" 
+            aria-selected="false"
+            onload="if (window.location.href === this.href) this.setAttribute('aria-selected', 'true');"
+          >
             International
-          </button>
+          </a>
+          <a 
+            type="button" 
+            href="https://poelle-atelier.com/" 
+            onclick="if (window.location.href === this.href) event.preventDefault();"
+            class="popover__value-option" 
+            role="option" 
+            aria-selected="false"
+            onload="if (window.location.href === this.href) this.setAttribute('aria-selected', 'true');"
+          >
+            United States
+          </a>
+          <a 
+            type="button" 
+            href="https://euro.poelle-atelier.com/" 
+            onclick="if (window.location.href === this.href) event.preventDefault();"
+            class="popover__value-option" 
+            role="option" 
+            aria-selected="false"
+            onload="if (window.location.href === this.href) this.setAttribute('aria-selected', 'true');"
+          >
+            Europe
+          </a>
+          <a 
+            type="button" 
+            href="https://poelle.pl/" 
+            onclick="if (window.location.href === this.href) event.preventDefault();"
+            class="popover__value-option" 
+            role="option" 
+            aria-selected="false"
+            onload="if (window.location.href === this.href) this.setAttribute('aria-selected', 'true');"
+          >
+            Poland
+          </a>
+          <a 
+            type="button" 
+            href="https://poelle.ua/" 
+            onclick="if (window.location.href === this.href) event.preventDefault();"
+            class="popover__value-option" 
+            role="option" 
+            aria-selected="false"
+            onload="if (window.location.href === this.href) this.setAttribute('aria-selected', 'true');"
+          >
+            Ukraine
+          </a>
         </x-listbox>
       </x-popover>
     </div>
