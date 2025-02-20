@@ -42,7 +42,7 @@ Supported variables
             onclick="if (window.location.href === this.href) event.preventDefault();"
             class="popover__value-option" 
             role="option" 
-            aria-selected="{% if page.url == 'https://poelle-atelier.com/' %}true{% endif %}"
+            aria-selected="{% if request.host == 'poelle-atelier.com' %}true{% else %}false{% endif %}"
           >
             International
           </a>
@@ -52,7 +52,7 @@ Supported variables
             onclick="if (window.location.href === this.href) event.preventDefault();"
             class="popover__value-option" 
             role="option" 
-            aria-selected="{% if page.url == 'https://euro.poelle-atelier.com/' %}true{% endif %}"
+            aria-selected="{% if request.host == 'euro.poelle-atelier.com' %}true{% else %}false{% endif %}"
           >
             Europe
           </a>
@@ -62,7 +62,7 @@ Supported variables
             onclick="if (window.location.href === this.href) event.preventDefault();"
             class="popover__value-option" 
             role="option" 
-            aria-selected="{% if page.url == 'https://poelle.pl/' %}true{% endif %}"
+            aria-selected="{% if request.host == 'poelle.pl' %}true{% else %}false{% endif %}"
           >
             Poland
           </a>
@@ -72,7 +72,7 @@ Supported variables
             onclick="if (window.location.href === this.href) event.preventDefault();"
             class="popover__value-option" 
             role="option" 
-            aria-selected="false""
+            aria-selected="false"
           >
             Ukraine
           </a>
