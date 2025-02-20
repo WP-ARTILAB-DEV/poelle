@@ -1107,12 +1107,12 @@ shopify-accelerated-checkout, shopify-accelerated-checkout-cart {
 }
 
 .popover__value-option[aria-selected="true"] {
-  padding-left: 12px;
+  padding-left: 24px;
 }
 
 .popover__value-option[aria-selected="true"]:before {
   content: '';
-  width: 10px;
+  width: 16px;
   height: 2px;
   position: absolute;
   top: 50%;
