@@ -42,21 +42,9 @@ Supported variables
             onclick="if (window.location.href === this.href) event.preventDefault();"
             class="popover__value-option" 
             role="option" 
-            aria-selected="false"
-            onload="if (window.location.href === this.href) this.setAttribute('aria-selected', 'true');"
+            aria-selected="{% if page.url == 'https://poelle-atelier.com/' %}true{% endif %}"
           >
             International
-          </a>
-          <a 
-            type="button" 
-            href="https://poelle-atelier.com/" 
-            onclick="if (window.location.href === this.href) event.preventDefault();"
-            class="popover__value-option" 
-            role="option" 
-            aria-selected="false"
-            onload="if (window.location.href === this.href) this.setAttribute('aria-selected', 'true');"
-          >
-            United States
           </a>
           <a 
             type="button" 
@@ -64,8 +52,7 @@ Supported variables
             onclick="if (window.location.href === this.href) event.preventDefault();"
             class="popover__value-option" 
             role="option" 
-            aria-selected="false"
-            onload="if (window.location.href === this.href) this.setAttribute('aria-selected', 'true');"
+            aria-selected="{% if page.url == 'https://euro.poelle-atelier.com/' %}true{% endif %}"
           >
             Europe
           </a>
@@ -75,8 +62,7 @@ Supported variables
             onclick="if (window.location.href === this.href) event.preventDefault();"
             class="popover__value-option" 
             role="option" 
-            aria-selected="false"
-            onload="if (window.location.href === this.href) this.setAttribute('aria-selected', 'true');"
+            aria-selected="{% if page.url == 'https://poelle.pl/' %}true{% endif %}"
           >
             Poland
           </a>
@@ -86,8 +72,7 @@ Supported variables
             onclick="if (window.location.href === this.href) event.preventDefault();"
             class="popover__value-option" 
             role="option" 
-            aria-selected="false"
-            onload="if (window.location.href === this.href) this.setAttribute('aria-selected', 'true');"
+            aria-selected="false""
           >
             Ukraine
           </a>
