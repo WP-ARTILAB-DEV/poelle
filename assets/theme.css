@@ -1100,9 +1100,25 @@ shopify-accelerated-checkout, shopify-accelerated-checkout-cart {
 
 .popover__value-option {
   text-align: inherit;
+  position: relative;
   width: 100%;
   color: rgb(var(--text-color) / .65);
   transition: color .2s ease-in-out;
+}
+
+.popover__value-option[aria-selected="true"] {
+  padding-left: 12px;
+}
+
+.popover__value-option[aria-selected="true"]:before {
+  content: '';
+  width: 10px;
+  height: 2px;
+  position: absolute;
+  top: 50%;
+  left: 0;
+  margin-top: -1px;
+  background-color: rgb(var(--text-color));
 }
 
 .popover__value-option[aria-selected="true"], .popover__value-option:hover {
