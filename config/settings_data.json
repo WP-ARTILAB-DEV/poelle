@@ -139,6 +139,18 @@
           "ngr_auto_foot": false,
           "ngr_disable_overlay": true
         }
+      },
+      "10180303454817949485": {
+        "type": "shopify://apps/geolocation-redirects-xapps/blocks/markets-widget/99c42a40-4a88-4244-a03e-a752a0b4e07d",
+        "disabled": false,
+        "settings": {
+          "ngr_test_mode": true,
+          "ngr_disable_widget": false,
+          "ngr_force_disable": false,
+          "ngr_auto_once": true,
+          "ngr_auto_once_type": "session",
+          "ngr_auto_bots": true
+        }
       }
     },
     "color_schemes": {
