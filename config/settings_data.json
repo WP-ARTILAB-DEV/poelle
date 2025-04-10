@@ -154,6 +154,31 @@
           "style_colors_cta_button": "#222353",
           "style_colors_text": "#222353"
         }
+      },
+      "5858961087409699889": {
+        "type": "shopify://apps/geolocation-orbe/blocks/app-embed-footer-selector/7cb09287-cd2b-4646-837c-f1f9b6ea703e",
+        "disabled": true,
+        "settings": {
+          "footer_ui_type": "popup",
+          "option_language": true,
+          "style_corners": "square",
+          "style_dropdown": "outlined",
+          "option_classic_flag_style": "square",
+          "option_classic_currency_type": "none",
+          "search_country": true,
+          "block_background": "#fff",
+          "style_colors_background": "#fff",
+          "style_colors_border": "#222353",
+          "style_colors_text": "#222353",
+          "option_modal_continent": true,
+          "option_flag_style": "square",
+          "option_currency_type": "iso",
+          "option_modal_language": false,
+          "title": "Select Your Region",
+          "language_title": "Preferred Language",
+          "helper_text": "Changing language will not affect your selected region",
+          "block_alignement": "center"
+        }
       }
     },
     "color_schemes": {
