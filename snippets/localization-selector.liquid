@@ -38,21 +38,21 @@ Supported variables
         <x-listbox class="popover__value-list">
           <a 
             type="button" 
-            href="https://poelle-atelier.com/" 
+            href="https://poelle.com/" 
             onclick="if (window.location.href === this.href) event.preventDefault();"
             class="popover__value-option" 
             role="option" 
-            aria-selected="{% if request.host == 'poelle-atelier.com' %}true{% else %}false{% endif %}"
+            aria-selected="{% if request.host == 'poelle.com' %}true{% else %}false{% endif %}"
           >
             International
           </a>
           <a 
             type="button" 
-            href="https://euro.poelle-atelier.com/" 
+            href="https://eu.poelle.com/" 
             onclick="if (window.location.href === this.href) event.preventDefault();"
             class="popover__value-option" 
             role="option" 
-            aria-selected="{% if request.host == 'euro.poelle-atelier.com' %}true{% else %}false{% endif %}"
+            aria-selected="{% if request.host == 'eu.poelle.com' %}true{% else %}false{% endif %}"
           >
             Europe
           </a>
@@ -65,6 +65,16 @@ Supported variables
             aria-selected="{% if request.host == 'poelle.pl' %}true{% else %}false{% endif %}"
           >
             Poland
+          </a>
+          <a 
+            type="button" 
+            href="https://poelle.uk/" 
+            onclick="if (window.location.href === this.href) event.preventDefault();"
+            class="popover__value-option" 
+            role="option" 
+            aria-selected="{% if request.host == 'poelle.uk' %}true{% else %}false{% endif %}"
+          >
+            United Kingdom
           </a>
           <a 
             type="button" 
