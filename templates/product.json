@@ -115,6 +115,17 @@
             "liquid": "",
             "page": ""
           }
+        },
+        "accordion_qkBCBH": {
+          "type": "accordion",
+          "settings": {
+            "show_below_gallery": false,
+            "icon": "none",
+            "title": "Delivery & Returns",
+            "content": "<p><strong>Free Shipping</strong></p><p>Poelle offers free shipping for all orders. Standard orders take 5 business days to deliver. </p><p><strong>Returns & Refunds</strong></p><p>We have a hassle-free 30-day money-back guarantee. If you aren’t totally satisfied with your purchase for any reason, we’ll give you a full refund within 30 days of receipt. <br/></p>",
+            "liquid": "",
+            "page": ""
+          }
         }
       },
       "block_order": [
@@ -129,7 +140,8 @@
         "complementary_products_MdRzjy",
         "buy_buttons",
         "wishlist_king_wishlist_button_block_eggazR",
-        "accordion_3ABwrq"
+        "accordion_3ABwrq",
+        "accordion_qkBCBH"
       ],
       "settings": {
         "color_scheme": "",
