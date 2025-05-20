@@ -381,7 +381,9 @@
   "platform_customizations": {
     "custom_css": [
       ".thumbnail-swatch img {object-fit: cover;}",
-      "#more-payment-options-link {display: none;}"
+      "#more-payment-options-link {display: none;}",
+      ".poelle-delivery-note {display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: #333333; margin-bottom: 12px; padding: 6px 12px; border: 1px solid #e0e0e0; border-radius: 0; background-color: #fafafa;}",
+      ".status-dot {width: 8px; height: 8px; border-radius: 50%; background-color: #4caf50; display: inline-block;}"
     ]
   }
 }
