@@ -15,14 +15,28 @@
         "0d23154d-fe95-43af-abf8-66b5aa9c14e0": {
           "type": "shopify://apps/collabs/blocks/application-page/54758706-9f25-4fa9-a553-64720a4c998b",
           "settings": {
-            "heading": "Join the Poelle Atelier community"
+            "heading": "Join the Poelle Atelier community",
+            "show_square_logo": true,
+            "show_partnership_info": true,
+            "button_text": "Apply now",
+            "number_of_images": "4",
+            "logo_position": "above",
+            "corner_style": "square",
+            "button_background_color": "#222353",
+            "button_label_color": "#ffffff",
+            "link_color": "#222353"
           }
         }
       },
       "block_order": [
         "0d23154d-fe95-43af-abf8-66b5aa9c14e0"
       ],
-      "settings": {}
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": true,
+        "remove_vertical_spacing": false,
+        "remove_horizontal_spacing": false
+      }
     }
   },
   "order": [
