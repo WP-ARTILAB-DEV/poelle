@@ -13,6 +13,51 @@
 
     <link rel="canonical" href="{{ canonical_url }}">
 
+    {% assign page_path = request.path %}
+    
+    {% if request.query_string != blank %}
+      {% assign page_path = page_path | append: '?' | append: request.query_string %}
+    {% endif %}
+
+    {% assign hreflangs = 
+      'poelle.ua|uk-ua,
+      poelle.pl|pl-pl,
+      eu.poelle.com|en-at,
+      eu.poelle.com|en-be,
+      eu.poelle.com|en-ch,
+      eu.poelle.com|en-cz,
+      eu.poelle.com|en-de,
+      eu.poelle.com|en-dk,
+      eu.poelle.com|en-es,
+      eu.poelle.com|en-fi,
+      eu.poelle.com|en-fr,
+      eu.poelle.com|en-ie,
+      eu.poelle.com|en-it,
+      eu.poelle.com|en-nl,
+      eu.poelle.com|en-no,
+      eu.poelle.com|en-pt,
+      eu.poelle.com|en-se,
+      eu.poelle.com|en-ax,
+      eu.poelle.com|en-al,
+      eu.poelle.com|en-ad,
+      eu.poelle.com|en-bg,
+      eu.poelle.com|en-hr,
+      eu.poelle.com|en-ee,
+      eu.poelle.com|en-fo,
+      eu.poelle.com|en-gi,
+      eu.poelle.com|en-gr,
+      eu.poelle.com|en-gg,
+      eu.poelle.com|en-hu,
+      eu.poelle.com|en-is,
+      poelle.uk|en-gb,
+      poelle.com|en-us,
+      poelle.com|x-default' | split: ',' %}
+
+    {% for item in hreflangs %}
+      {% assign parts = item | strip | split: '|' %}
+      <link rel="alternate" hreflang="{{ parts[1] | strip }}" href="https://{{ parts[0] | strip }}{{ page_path }}" />
+    {% endfor %}
+
     {%- if settings.favicon -%}
       <link rel="shortcut icon" href="{{ settings.favicon | image_url: width: 96 }}">
       <link rel="apple-touch-icon" href="{{ settings.favicon | image_url: width: 180 }}">
