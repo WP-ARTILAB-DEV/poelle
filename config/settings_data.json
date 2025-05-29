@@ -31,7 +31,7 @@
     "color_swatch_config": "Milky: #ededd0\nRose Gold: #ededd0\nBrown: #632c00\nMarsala: #581d22\nCherry: #750027\nYellow: #eded8e\nChoco: #3b231a\nCaramel: #c37c54\nСzerwony: #C40012",
     "product_image_aspect_ratio": "portrait_crop",
     "product_color_display": "count",
-    "favicon": "shopify://shop_images/cropped-favicon.png",
+    "favicon": "shopify://shop_images/symbol-logo.svg",
     "content_for_index": [],
     "blocks": {
       "855628211100114053": {
@@ -151,11 +151,6 @@
           "ngr_auto_once_type": "session",
           "ngr_auto_bots": true
         }
-      },
-      "12142455316664340074": {
-        "type": "shopify://apps/digital-darts-hreflang-tags/blocks/hreglang_tag/9a38367c-c3ce-4d6e-93ea-48ab8009c8a5",
-        "disabled": false,
-        "settings": {}
       }
     },
     "color_schemes": {
