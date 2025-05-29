@@ -39,7 +39,7 @@ Supported variables
           <a 
             type="button" 
             tabindex="0"
-            href="https://poelle.com{{ request.path }}{{ request.query_string | prepend: '?' }}"
+            href="https://poelle.com{{ request.path }}{% if request.query_string != blank %}?{{ request.query_string }}{% endif %}"
             onclick="if (window.location.hostname === new URL(this.href).hostname) event.preventDefault();"
             class="popover__value-option" 
             role="option" 
@@ -49,7 +49,7 @@ Supported variables
           </a>
           <a 
             type="button" 
-            href="https://eu.poelle.com{{ request.path }}{{ request.query_string | prepend: '?' }}"
+            href="https://eu.poelle.com{{ request.path }}{% if request.query_string != blank %}?{{ request.query_string }}{% endif %}"
             onclick="if (window.location.hostname === new URL(this.href).hostname) event.preventDefault();"
             class="popover__value-option" 
             role="option" 
@@ -59,7 +59,7 @@ Supported variables
           </a>
           <a 
             type="button" 
-            href="https://poelle.pl{{ request.path }}{{ request.query_string | prepend: '?' }}"
+            href="https://poelle.pl{{ request.path }}{% if request.query_string != blank %}?{{ request.query_string }}{% endif %}"
             onclick="if (window.location.hostname === new URL(this.href).hostname) event.preventDefault();"
             class="popover__value-option" 
             role="option" 
@@ -69,7 +69,7 @@ Supported variables
           </a>
           <a 
             type="button" 
-            href="https://poelle.uk{{ request.path }}{{ request.query_string | prepend: '?' }}"
+            href="https://poelle.uk{{ request.path }}{% if request.query_string != blank %}?{{ request.query_string }}{% endif %}"
             onclick="if (window.location.hostname === new URL(this.href).hostname) event.preventDefault();"
             class="popover__value-option" 
             role="option" 
@@ -79,7 +79,7 @@ Supported variables
           </a>
           <a 
             type="button" 
-            href="https://poelle.ua{{ request.path }}{{ request.query_string | prepend: '?' }}"
+            href="https://poelle.ua{{ request.path }}{% if request.query_string != blank %}?{{ request.query_string }}{% endif %}"
             class="popover__value-option" 
             role="option" 
             aria-selected="false"
