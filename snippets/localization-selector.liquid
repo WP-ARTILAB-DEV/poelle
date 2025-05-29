@@ -38,8 +38,9 @@ Supported variables
         <x-listbox class="popover__value-list">
           <a 
             type="button" 
-            href="https://poelle.com/" 
-            onclick="if (window.location.href === this.href) event.preventDefault();"
+            tabindex="0"
+            href="https://poelle.com{{ request.path }}{{ request.query_string | prepend: '?' }}"
+            onclick="if (window.location.hostname === new URL(this.href).hostname) event.preventDefault();"
             class="popover__value-option" 
             role="option" 
             aria-selected="{% if request.host == 'poelle.com' %}true{% else %}false{% endif %}"
@@ -48,8 +49,8 @@ Supported variables
           </a>
           <a 
             type="button" 
-            href="https://eu.poelle.com/" 
-            onclick="if (window.location.href === this.href) event.preventDefault();"
+            href="https://eu.poelle.com{{ request.path }}{{ request.query_string | prepend: '?' }}"
+            onclick="if (window.location.hostname === new URL(this.href).hostname) event.preventDefault();"
             class="popover__value-option" 
             role="option" 
             aria-selected="{% if request.host == 'eu.poelle.com' %}true{% else %}false{% endif %}"
@@ -58,8 +59,8 @@ Supported variables
           </a>
           <a 
             type="button" 
-            href="https://poelle.pl/" 
-            onclick="if (window.location.href === this.href) event.preventDefault();"
+            href="https://poelle.pl{{ request.path }}{{ request.query_string | prepend: '?' }}"
+            onclick="if (window.location.hostname === new URL(this.href).hostname) event.preventDefault();"
             class="popover__value-option" 
             role="option" 
             aria-selected="{% if request.host == 'poelle.pl' %}true{% else %}false{% endif %}"
@@ -68,8 +69,8 @@ Supported variables
           </a>
           <a 
             type="button" 
-            href="https://poelle.uk/" 
-            onclick="if (window.location.href === this.href) event.preventDefault();"
+            href="https://poelle.uk{{ request.path }}{{ request.query_string | prepend: '?' }}"
+            onclick="if (window.location.hostname === new URL(this.href).hostname) event.preventDefault();"
             class="popover__value-option" 
             role="option" 
             aria-selected="{% if request.host == 'poelle.uk' %}true{% else %}false{% endif %}"
@@ -78,8 +79,7 @@ Supported variables
           </a>
           <a 
             type="button" 
-            href="https://poelle.ua/" 
-            onclick="if (window.location.href === this.href) event.preventDefault();"
+            href="https://poelle.ua{{ request.path }}{{ request.query_string | prepend: '?' }}"
             class="popover__value-option" 
             role="option" 
             aria-selected="false"
