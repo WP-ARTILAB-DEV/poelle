@@ -29,12 +29,12 @@
       "type": "newsletter-popup",
       "settings": {
         "color_scheme": "",
-        "apparition_delay": 10,
+        "apparition_delay": 5,
         "show_only_on_index": false,
         "hide_for_account_holders": true,
         "show_only_once": true,
         "show_newsletter_form": true,
-        "title": "Signup for our newsletter",
+        "title": "Signup to get -10% off",
         "content": "Sign up to our newsletter to receive exclusive offers and get 10% off your first order",
         "button_text": "Subscribe"
       }
