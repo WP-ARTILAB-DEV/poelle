@@ -3201,6 +3201,8 @@ tr[onclick]:hover {
 }
 
 .payment-methods {
+  filter: grayscale(1);
+  opacity: 0.8;
   flex-wrap: wrap;
   gap: 1rem;
   display: flex;
@@ -4567,7 +4569,7 @@ product-rerender {
 
 .footer__aside .payment-methods {
   justify-content: center;
-  max-width: 30rem;
+  max-width: 20rem;
 }
 
 @media screen and (min-width: 700px) {
