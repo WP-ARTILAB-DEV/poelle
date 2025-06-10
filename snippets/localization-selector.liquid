@@ -27,7 +27,7 @@ Supported variables
     {%- endcomment -%}
 
     <div class="relative">
-      <button type="button" class="localization-toggle heading link-faded" aria-controls="{{ localization_popover_id }}" aria-label="{{ 'general.localization.region_selector_button' | t | escape }}" aria-expanded="false">
+      <button type="button" class="localization-toggle link-faded" aria-controls="{{ localization_popover_id }}" aria-label="{{ 'general.localization.region_selector_button' | t | escape }}" aria-expanded="false">
         {{ 'general.localization.region_selector_button' | t }}
         {%- render 'icon' with 'chevron-down' -%}
       </button>
