@@ -6029,6 +6029,11 @@ product-rerender {
     object-position: center;
     height: 100%;
   }
+
+  .product-gallery__carousel {
+    max-height: none !important;
+    overflow: visible !important;
+  }
 }
 
 .product-info {
