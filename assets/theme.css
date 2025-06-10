@@ -6018,13 +6018,12 @@ product-rerender {
 
   .product-gallery__media.is-initial {
     height: 100vh;
-    margin-left: -48px;
     margin-top: -49px;
-    width: calc(65vw - 32px);
+    width: 100%;
   }
 
   .product-gallery__media.is-initial > * {
-    width: auto;
+    width: 100%;
     object-fit: cover;
     object-position: center;
     height: 100%;
