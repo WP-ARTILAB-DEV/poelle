@@ -54,12 +54,12 @@ therefore using a different structure for the Shadow DOM template
         {%- for link in menu.links -%}
           <li>
             {%- if link.links.size > 0 -%}
-              <button type="button" class="header-sidebar__linklist-button {% if section.settings.sidebar_text_font == 'heading' %}h6{% endif %}" aria-controls="header-panel-{{ forloop.index }}" aria-expanded="false">
+              <button type="button" class="header-sidebar__linklist-button" aria-controls="header-panel-{{ forloop.index }}" aria-expanded="false">
                 {{- link.title -}}
                 {%- render 'icon' with 'chevron-right', width: 12, direction_aware: true -%}
               </button>
             {%- else -%}
-              <a href="{{ link.url }}" class="header-sidebar__linklist-button {% if section.settings.sidebar_text_font == 'heading' %}h6{% endif %}">
+              <a href="{{ link.url }}" class="header-sidebar__linklist-button">
                 {{- link.title -}}
               </a>
             {%- endif -%}
@@ -142,7 +142,7 @@ therefore using a different structure for the Shadow DOM template
                         </details>
                       </accordion-disclosure>
                     {%- else -%}
-                      <a href="{{ sub_link.url }}" class="header-sidebar__linklist-button {% if section.settings.sidebar_text_font == 'heading' %}h6{% endif %}">
+                      <a href="{{ sub_link.url }}" class="header-sidebar__linklist-button">
                         {{- sub_link.title -}}
                       </a>
                     {%- endif -%}
