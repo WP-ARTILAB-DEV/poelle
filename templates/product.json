@@ -165,6 +165,29 @@
         "max_image_zoom_level": 3
       }
     },
+    "rich_text_reECi4": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_PmkRj6": {
+          "type": "heading",
+          "settings": {
+            "text": "Our clients",
+            "heading_tag": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_PmkRj6"
+      ],
+      "name": "t:sections.rich_text.presets.rich_text.name",
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": false,
+        "content_width": "sm",
+        "text_position": "center",
+        "remove_vertical_spacing": true
+      }
+    },
     "1747721890101b17fb": {
       "type": "apps",
       "blocks": {
@@ -179,7 +202,7 @@
             "slide_size": "250",
             "border": 0,
             "border_color": "linear-gradient(to right, #833ab4, #fd1d1d, #fcb045)",
-            "slide_rounding": "20",
+            "slide_rounding": "0",
             "padding_top": 40,
             "padding_bottom": 40,
             "slide_spacing": 16,
@@ -189,7 +212,7 @@
             "show_products": false,
             "show_captions": false,
             "autoplay_mode": "all",
-            "autoscroll_duration": 0,
+            "autoscroll_duration": 3,
             "click_action": "fullscreen",
             "float_location": "bottom_right",
             "float_size": "medium",
@@ -204,8 +227,8 @@
       ],
       "settings": {
         "color_scheme": "",
-        "separate_section_with_border": true,
-        "remove_vertical_spacing": false,
+        "separate_section_with_border": false,
+        "remove_vertical_spacing": true,
         "remove_horizontal_spacing": true
       }
     },
@@ -273,6 +296,7 @@
   },
   "order": [
     "main",
+    "rich_text_reECi4",
     "1747721890101b17fb",
     "multiple_media_with_text_CdQEKt",
     "related-products"
