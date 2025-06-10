@@ -1,1 +1,63 @@
-{"type":"footer","name":"Footer group","sections":{"footer":{"type":"footer","blocks":{"newsletter_VLW4y9":{"type":"newsletter","settings":{"title":"Newsletter","content":"<p>Sign up to our newsletter to receive exclusive offers and get 10% off your first order<\/p>","button_background":"","button_text_color":""}},"links_hdbM8z":{"type":"links","settings":{"menu":"footer","show_menu_title":true,"menu_title":"Customer Care"}},"links":{"type":"links","settings":{"menu":"legal-menu","show_menu_title":true,"menu_title":"Legal"}},"links_xPHPxG":{"type":"links","settings":{"menu":"social-menu","show_menu_title":true,"menu_title":"Social"}}},"block_order":["newsletter_VLW4y9","links_hdbM8z","links","links_xPHPxG"],"settings":{"color_scheme":"scheme-1","separate_section_with_border":false,"show_social_media":true,"show_payment_icons":true,"show_country_selector":true,"show_country_name":true,"show_country_flag":true,"show_locale_selector":true}}},"order":["footer"]}
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "footer",
+  "name": "Footer group",
+  "sections": {
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "newsletter_VLW4y9": {
+          "type": "newsletter",
+          "settings": {
+            "title": "Newsletter",
+            "content": "<p>Sign up to our newsletter to receive exclusive offers and get 10% off your first order</p>",
+            "button_background": "",
+            "button_text_color": ""
+          }
+        },
+        "links_hdbM8z": {
+          "type": "links",
+          "settings": {
+            "menu": "footer",
+            "show_menu_title": true,
+            "menu_title": "Customer Care"
+          }
+        },
+        "links": {
+          "type": "links",
+          "settings": {
+            "menu": "legal-menu",
+            "show_menu_title": true,
+            "menu_title": "Legal"
+          }
+        }
+      },
+      "block_order": [
+        "newsletter_VLW4y9",
+        "links_hdbM8z",
+        "links"
+      ],
+      "settings": {
+        "color_scheme": "scheme-1",
+        "separate_section_with_border": false,
+        "show_social_media": true,
+        "show_payment_icons": true,
+        "show_country_selector": true,
+        "show_country_name": true,
+        "show_country_flag": true,
+        "show_locale_selector": true
+      }
+    }
+  },
+  "order": [
+    "footer"
+  ]
+}
