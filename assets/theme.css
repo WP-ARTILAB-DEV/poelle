@@ -4955,6 +4955,10 @@ product-rerender {
   transform: scaleX(0);
 }
 
+.header__dropdown-main-item {
+  text-transform: uppercase;
+}
+
 [aria-expanded="true"] > .header__dropdown-menu:before {
   transform: scaleX(1);
 }
