@@ -590,7 +590,7 @@ shopify-accelerated-checkout, shopify-accelerated-checkout-cart {
 
 .content-over-media > :is(img, video, iframe, svg, video-media), .content-over-media > picture img, .content-over-media > image-parallax img {
   /* height: var(--content-over-media-height, auto); */
-  height: 100vh;
+  height: auto;
   overflow-wrap: anywhere;
   object-fit: cover;
   object-position: center;
