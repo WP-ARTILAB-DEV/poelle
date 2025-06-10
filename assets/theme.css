@@ -6015,6 +6015,20 @@ product-rerender {
   .product-gallery__media {
     scroll-margin-block-start: 1.25rem;
   }
+
+  .product-gallery__media.is-initial {
+    height: 100vh;
+    margin-left: -48px;
+    margin-top: -49px;
+    width: calc(65vw - 32px);
+  }
+
+  .product-gallery__media.is-initial > * {
+    width: auto;
+    object-fit: cover;
+    object-position: center;
+    height: 100%;
+  }
 }
 
 .product-info {
