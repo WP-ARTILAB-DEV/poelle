@@ -14,6 +14,7 @@
       "blocks": {
         "video_cYVVMa": {
           "type": "video",
+          "disabled": true,
           "settings": {
             "video": "shopify://files/videos/Poelle_Color_Field_Desktop.mp4",
             "mobile_video": "shopify://files/videos/Poelle_Color_Field_Mobile.mp4",
@@ -39,10 +40,91 @@
             "border_color": "",
             "gradient_overlay": "linear-gradient(180deg, rgba(54, 54, 54, 0.2), rgba(4, 4, 4, 0.65) 100%)"
           }
+        },
+        "image_UrfJQK": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_7305.jpg",
+            "subheading": "",
+            "title": "Francesca bag",
+            "mobile_text_position": "place-self-center text-center",
+            "desktop_text_position": "sm:place-self-center sm:text-center",
+            "content_max_width": 780,
+            "button_1_text": "",
+            "button_1_link": "",
+            "button_1_style": "solid",
+            "button_1_background": "#ffffff",
+            "button_1_text_color": "#000000",
+            "button_2_text": "Buy now",
+            "button_2_link": "shopify://products/francesca-bag-in-milky",
+            "button_2_style": "outline",
+            "button_2_background": "#ffffff",
+            "button_2_text_color": "#000000",
+            "background": "",
+            "background_opacity": 50,
+            "text_color": "#ffffff",
+            "border_color": "",
+            "gradient_overlay": "linear-gradient(180deg, rgba(54, 54, 54, 0.2), rgba(4, 4, 4, 0.65) 100%)"
+          }
+        },
+        "image_Y9TKi7": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/14.jpg",
+            "subheading": "",
+            "title": "Riposo bag",
+            "mobile_text_position": "place-self-center text-center",
+            "desktop_text_position": "sm:place-self-center sm:text-center",
+            "content_max_width": 780,
+            "button_1_text": "",
+            "button_1_link": "",
+            "button_1_style": "solid",
+            "button_1_background": "#ffffff",
+            "button_1_text_color": "#000000",
+            "button_2_text": "buy now",
+            "button_2_link": "shopify://products/riposo-bag-in-black",
+            "button_2_style": "outline",
+            "button_2_background": "#ffffff",
+            "button_2_text_color": "#000000",
+            "background": "",
+            "background_opacity": 50,
+            "text_color": "#ffffff",
+            "border_color": "",
+            "gradient_overlay": "linear-gradient(180deg, rgba(54, 54, 54, 0.2), rgba(4, 4, 4, 0.65) 100%)"
+          }
+        },
+        "image_jLLwem": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/16.jpg",
+            "subheading": "",
+            "title": "Costa bag",
+            "mobile_text_position": "place-self-center text-center",
+            "desktop_text_position": "sm:place-self-center sm:text-center",
+            "content_max_width": 780,
+            "button_1_text": "",
+            "button_1_link": "",
+            "button_1_style": "solid",
+            "button_1_background": "#ffffff",
+            "button_1_text_color": "#000000",
+            "button_2_text": "buy now",
+            "button_2_link": "shopify://products/costa-bag-in-black",
+            "button_2_style": "outline",
+            "button_2_background": "#ffffff",
+            "button_2_text_color": "#000000",
+            "background": "",
+            "background_opacity": 50,
+            "text_color": "#ffffff",
+            "border_color": "",
+            "gradient_overlay": "linear-gradient(180deg, rgba(54, 54, 54, 0.2), rgba(4, 4, 4, 0.65) 100%)"
+          }
         }
       },
       "block_order": [
-        "video_cYVVMa"
+        "video_cYVVMa",
+        "image_UrfJQK",
+        "image_Y9TKi7",
+        "image_jLLwem"
       ],
       "settings": {
         "allow_transparent_header": true,
@@ -104,7 +186,7 @@
         "video_size": "auto",
         "video": "shopify://files/videos/img_4806.mp4",
         "external_video_url": "",
-        "poster": "shopify://shop_images/cecilie-bag-450x253_e5d631b6-1583-454d-88c1-7c980f68bca5.png",
+        "poster": "shopify://shop_images/6.jpg",
         "text_color": "#ffffff"
       }
     },
@@ -114,14 +196,14 @@
         "image-1": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/3-3.png",
+            "image": "shopify://shop_images/17.jpg",
             "rotation": 0
           }
         },
         "image-2": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/img_0256.jpg",
+            "image": "shopify://shop_images/12.jpg",
             "rotation": 0
           }
         }
