@@ -6020,6 +6020,7 @@ product-rerender {
     height: 100vh;
     margin-top: -49px;
     width: 100%;
+    min-height: 140%;
   }
 
   .product-gallery__media.is-initial > * {
