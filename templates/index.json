@@ -14,18 +14,17 @@
       "blocks": {
         "video_cYVVMa": {
           "type": "video",
-          "disabled": true,
           "settings": {
-            "video": "shopify://files/videos/Poelle_Color_Field_Desktop.mp4",
-            "mobile_video": "shopify://files/videos/Poelle_Color_Field_Mobile.mp4",
+            "video": "shopify://files/videos/IMG_5692.MP4",
+            "mobile_video": "shopify://files/videos/IMG_5693.MP4",
             "allow_sound": false,
-            "subheading": "Inspired by art",
-            "title": "Color Field collection",
+            "subheading": "New Resort Collection",
+            "title": "Dolce Far Niente Collection",
             "mobile_text_position": "place-self-center text-center",
             "desktop_text_position": "sm:place-self-center sm:text-center",
             "content_max_width": 780,
             "button_1_text": "View the collection",
-            "button_1_link": "shopify://collections/color-field",
+            "button_1_link": "shopify://collections/dolce-far-niente",
             "button_1_style": "link",
             "button_1_background": "#ffffff",
             "button_1_text_color": "#000000",
