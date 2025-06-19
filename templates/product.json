@@ -62,10 +62,6 @@
             "selector_style": "block"
           }
         },
-        "quantity_selector": {
-          "type": "quantity_selector",
-          "settings": {}
-        },
         "complementary_products_MdRzjy": {
           "type": "complementary_products",
           "settings": {
@@ -142,7 +138,6 @@
         "variant_picker",
         "product_variations_7QRVej",
         "product_variations_qbMW6L",
-        "quantity_selector",
         "complementary_products_MdRzjy",
         "liquid_RaNgMX",
         "buy_buttons",
@@ -192,7 +187,7 @@
       "type": "apps",
       "blocks": {
         "moast_shoppable_video_ugc_carousel_wwe3n3": {
-          "type": "shopify://apps/moast-shoppable-video-ugc/blocks/carousel/1ac7547b-5443-446c-868c-7fab4566ee16",
+          "type": "shopify://apps/moast/blocks/carousel/1ac7547b-5443-446c-868c-7fab4566ee16",
           "settings": {
             "feed": "",
             "product": "{{product}}",
