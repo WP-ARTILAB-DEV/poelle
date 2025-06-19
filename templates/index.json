@@ -184,6 +184,7 @@
         "show_controls": true,
         "video_size": "auto",
         "video": "shopify://files/videos/IMG_5692.MP4",
+        "mobile_video": "shopify://files/videos/IMG_5693.MP4",
         "external_video_url": "",
         "poster": "shopify://shop_images/6.jpg",
         "text_color": "#ffffff"
