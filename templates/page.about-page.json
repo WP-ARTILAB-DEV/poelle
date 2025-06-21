@@ -24,19 +24,11 @@
           "settings": {
             "content": "<p>Designed for movement. Built for presence.<br/>Poelle is quiet luxury for women who own their story.</p>"
           }
-        },
-        "link_C3gPDb": {
-          "type": "link",
-          "settings": {
-            "text": "Our Story",
-            "url": ""
-          }
         }
       },
       "block_order": [
         "heading_AcAGx8",
-        "richtext_XWHhdH",
-        "link_C3gPDb"
+        "richtext_XWHhdH"
       ],
       "name": "t:sections.image_with_text_overlay.presets.image_with_text_overlay.name",
       "settings": {
