@@ -97,12 +97,20 @@
           "type": "heading",
           "settings": {
             "text": "Poelle is an affordable luxury fashion brand of modern accessories to\t\t\t\t\t\tfill women lives with inspiration.",
-            "heading_tag": "h4"
+            "heading_tag": "h5"
+          }
+        },
+        "heading_YHwNjq": {
+          "type": "heading",
+          "settings": {
+            "text": "Poetry and Pelle",
+            "heading_tag": "h2"
           }
         }
       },
       "block_order": [
-        "heading_HCh8MJ"
+        "heading_HCh8MJ",
+        "heading_YHwNjq"
       ],
       "name": "t:sections.rich_text.presets.rich_text.name",
       "settings": {
