@@ -247,6 +247,36 @@
         "overlay_color": "#000000",
         "overlay_opacity": 0
       }
+    },
+    "rich_text_WxCHf6": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_zcUXE7": {
+          "type": "heading",
+          "settings": {
+            "text": "Poelle: Belong to yourself, inspire others",
+            "heading_tag": "h4"
+          }
+        },
+        "richtext_CgNmHU": {
+          "type": "richtext",
+          "settings": {
+            "content": "<p></p><h3><strong>About Poelle – Designed in Ukraine. Moving with You in New York.</strong></h3><p><strong>Poelle is a Ukrainian-born premium accessories brand built for women in motion.</strong> We craft modern minimalist leather bags for those who carry themselves with quiet strength, subtle confidence, and uncompromising standards. Though our roots are proudly Ukrainian, our ambitions are global — with our creative and operational presence now expanding into the heart of <strong>New York City</strong>, where fashion meets purpose.</p><p>At the core of Poelle lies a belief: <strong>a handbag is not decoration — it’s an instrument of identity</strong>. Every silhouette we design is made to move with you, not weigh you down. You won’t find oversized logos or overcomplicated trends here. Instead, you’ll discover soft structure, architectural balance, thoughtful hardware, and exceptional materials that are both sensual and durable.</p><p>Our bags are created in our own atelier by <strong>master artisans</strong> in Ukraine. We combine <strong>European heritage craftsmanship</strong> with the standards of the modern woman who demands both beauty and function. Every seam, edge, and lining is designed to last—not just physically, but emotionally. This is <strong>slow luxury</strong> for fast-paced lives.</p><p>We speak the language of <strong>future minimalism</strong>: clean lines, fluid silhouettes, bold softness. Inspired by architecture, movement, and modern femininity, Poelle offers more than accessories—we offer a sense of presence.</p><p>We are not trend-chasers. We are <strong>story-makers</strong>. Women who wear Poelle don’t ask for attention—they command it. They lead with action, grace, and precision. They value details others overlook, and carry themselves with a quiet power that speaks louder than any logo ever could.</p><p><strong>Why New York?</strong> Because it’s a city that moves like our women move—fast, bold, and with purpose. As we grow our presence in the U.S., we remain proudly rooted in our Ukrainian identity. Every bag is a reminder that excellence knows no borders.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_zcUXE7",
+        "richtext_CgNmHU"
+      ],
+      "name": "SEO Description",
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": true,
+        "content_width": "sm",
+        "text_position": "center",
+        "remove_vertical_spacing": false
+      }
     }
   },
   "order": [
@@ -254,6 +284,7 @@
     "featured-collections",
     "video_tR3iX3",
     "multiple-media-with-text",
-    "newsletter"
+    "newsletter",
+    "rich_text_WxCHf6"
   ]
 }
