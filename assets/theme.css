@@ -5659,6 +5659,12 @@ product-rerender {
   display: grid;
 }
 
+@media screen and (max-width: 767px) {
+  .logo-list__item:last-child:nth-child(3n) {
+    grid-column: 1 / -1;
+  }
+}
+
 @media screen and (min-width: 700px) {
   .logo-list__item {
     padding: 2rem 1.5rem;
