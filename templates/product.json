@@ -24,11 +24,6 @@
             "show_taxes_notice": false
           }
         },
-        "payment_terms": {
-          "type": "payment_terms",
-          "disabled": true,
-          "settings": {}
-        },
         "separator": {
           "type": "separator",
           "settings": {}
@@ -89,6 +84,10 @@
             "payment_button_text_color": ""
           }
         },
+        "payment_terms": {
+          "type": "payment_terms",
+          "settings": {}
+        },
         "wishlist_king_wishlist_button_block_eggazR": {
           "type": "shopify://apps/swish-formerly-wishlist-king/blocks/wishlist-button-block/194f5011-a43c-4b22-b12e-eaf20dc4506a",
           "settings": {
@@ -133,7 +132,6 @@
       "block_order": [
         "title",
         "price",
-        "payment_terms",
         "separator",
         "variant_picker",
         "product_variations_7QRVej",
@@ -141,6 +139,7 @@
         "complementary_products_MdRzjy",
         "liquid_RaNgMX",
         "buy_buttons",
+        "payment_terms",
         "wishlist_king_wishlist_button_block_eggazR",
         "accordion_3ABwrq",
         "accordion_qkBCBH"
