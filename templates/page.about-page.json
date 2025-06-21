@@ -113,6 +113,60 @@
         "remove_vertical_spacing": false
       }
     },
+    "multi_column_j4eAwa": {
+      "type": "multi-column",
+      "blocks": {
+        "image_with_text_TQQHry": {
+          "type": "image_with_text",
+          "settings": {
+            "title": "<strong>Belong to Yourself</strong>",
+            "heading_tag": "h3",
+            "content": "<p>We create for women who lead with presence, not noise.</p>",
+            "link_url": "",
+            "link_text": ""
+          }
+        },
+        "image_with_text_NNnAeK": {
+          "type": "image_with_text",
+          "settings": {
+            "title": "<strong>Functional Luxury</strong>",
+            "heading_tag": "h3",
+            "content": "<p>Every detail serves a purpose — style never compromises comfort.</p>",
+            "link_url": "",
+            "link_text": ""
+          }
+        },
+        "image_with_text_m4VLTC": {
+          "type": "image_with_text",
+          "settings": {
+            "title": "<strong>Craftsmanship</strong>",
+            "heading_tag": "h3",
+            "content": "<p>Rooted in heritage, made with purpose, and ready for the world. By the best ukrainian artisians.</p>",
+            "link_url": "",
+            "link_text": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_with_text_TQQHry",
+        "image_with_text_NNnAeK",
+        "image_with_text_m4VLTC"
+      ],
+      "name": "t:sections.multi_column.presets.multi_column.name",
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": true,
+        "columns_per_row": 3,
+        "stack_on_mobile": false,
+        "overlap_image": false,
+        "content_alignment": "center",
+        "text_alignment": "center",
+        "spacing": "md",
+        "subheading": "",
+        "title": "Our Values",
+        "content": ""
+      }
+    },
     "main": {
       "type": "main-page",
       "settings": {
@@ -126,6 +180,7 @@
     "image_with_text_overlay_QHQ8NM",
     "logo_list_fc7APb",
     "rich_text_67tpbw",
+    "multi_column_j4eAwa",
     "main"
   ]
 }
