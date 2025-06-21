@@ -9,12 +9,62 @@
  */
 {
   "sections": {
+    "image_with_text_overlay_QHQ8NM": {
+      "type": "image-with-text-overlay",
+      "blocks": {
+        "heading_AcAGx8": {
+          "type": "heading",
+          "settings": {
+            "text": "Belong to yourself, inspire others",
+            "heading_tag": "h1"
+          }
+        },
+        "richtext_XWHhdH": {
+          "type": "richtext",
+          "settings": {
+            "content": "<p>For the woman who doesn’t need to be loud to be seen.<br/>Crafted to echo her rhythm — not the noise.</p>"
+          }
+        },
+        "link_C3gPDb": {
+          "type": "link",
+          "settings": {
+            "text": "Our Story",
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "heading_AcAGx8",
+        "richtext_XWHhdH",
+        "link_C3gPDb"
+      ],
+      "name": "t:sections.image_with_text_overlay.presets.image_with_text_overlay.name",
+      "settings": {
+        "color_scheme": "scheme-3",
+        "image_size": "fill",
+        "image": "shopify://shop_images/img_0245_45bbf6b8-b55c-4937-8b8b-e096634e6f0e.jpg",
+        "mobile_image": "shopify://shop_images/img_0256.jpg",
+        "allow_transparent_header": true,
+        "reveal_on_scroll": true,
+        "remove_vertical_spacing": true,
+        "content_width": "md",
+        "mobile_text_position": "place-self-center text-center",
+        "desktop_text_position": "sm:place-self-center sm:text-center",
+        "overlay_color": "#000000",
+        "overlay_opacity": 50
+      }
+    },
     "main": {
       "type": "main-page",
-      "settings": {}
+      "settings": {
+        "color_scheme": "",
+        "show_title": true,
+        "page_width": "xs"
+      }
     }
   },
   "order": [
+    "image_with_text_overlay_QHQ8NM",
     "main"
   ]
 }
