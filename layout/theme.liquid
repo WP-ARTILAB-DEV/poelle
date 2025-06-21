@@ -22,7 +22,7 @@
     {% assign non_hreflang_paths = "/cart,/account,/account/login,/account/register,/search,/checkout" | split: "," %}
 
     {% unless non_hreflang_paths contains request.path %}
-      {% if request.page_type == 'article' and article.metafields.global.disable_hreflang == true %}
+      {% if request.page_type == 'article' and article.metafields.custom.disable_hreflang == true %}
         {%- comment -%} Don't show hreflang for this article {%- endcomment -%}
       {% else %}
         {% assign hreflangs = 
