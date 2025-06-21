@@ -5655,7 +5655,7 @@ product-rerender {
 .logo-list__item {
   outline: 1px solid rgb(var(--logo-list-item-border-color));
   place-items: center;
-  padding: 1.25rem;
+  padding: 0.75rem;
   display: grid;
 }
 
