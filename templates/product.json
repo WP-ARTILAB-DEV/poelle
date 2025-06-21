@@ -226,50 +226,6 @@
         "remove_horizontal_spacing": true
       }
     },
-    "multiple_media_with_text_CdQEKt": {
-      "type": "multiple-media-with-text",
-      "blocks": {
-        "image_jghQhd": {
-          "type": "image",
-          "settings": {
-            "image": "{{ product.featured_image }}",
-            "rotation": 0
-          }
-        },
-        "image_aKCctf": {
-          "type": "image",
-          "settings": {
-            "image": "{{ product.metafields.custom.second_featured_image.value }}",
-            "rotation": 0
-          }
-        }
-      },
-      "block_order": [
-        "image_jghQhd",
-        "image_aKCctf"
-      ],
-      "settings": {
-        "color_scheme": "",
-        "reveal_on_scroll": true,
-        "separate_section_with_border": true,
-        "media_position_desktop": "before_text",
-        "media_position_mobile": "before_text",
-        "media_layout": "overlap",
-        "media_alignment": "center",
-        "media_alignment_offset": 0,
-        "media_mobile_alignment_offset": 0,
-        "text_alignment": "center",
-        "subheading": "About",
-        "title": "{{ product.title }}",
-        "content": "<p>{{ product.description }}</p>",
-        "button_1_text": "",
-        "button_1_link": "",
-        "button_1_style": "solid",
-        "button_2_text": "",
-        "button_2_link": "",
-        "button_2_style": "solid"
-      }
-    },
     "related-products": {
       "type": "related-products",
       "settings": {
@@ -286,13 +242,50 @@
         "title": "Related products",
         "content": ""
       }
+    },
+    "rich_text_MekBrJ": {
+      "type": "rich-text",
+      "blocks": {
+        "subheading_CNGnNN": {
+          "type": "subheading",
+          "settings": {
+            "text": "{{ product.vendor }}"
+          }
+        },
+        "heading_c46tyw": {
+          "type": "heading",
+          "settings": {
+            "text": "{{ product.title }}",
+            "heading_tag": "h1"
+          }
+        },
+        "richtext_ed9h3V": {
+          "type": "richtext",
+          "settings": {
+            "content": "{{ product.description }}"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_CNGnNN",
+        "heading_c46tyw",
+        "richtext_ed9h3V"
+      ],
+      "name": "t:sections.rich_text.presets.rich_text.name",
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": true,
+        "content_width": "sm",
+        "text_position": "center",
+        "remove_vertical_spacing": false
+      }
     }
   },
   "order": [
     "main",
     "rich_text_reECi4",
     "1747721890101b17fb",
-    "multiple_media_with_text_CdQEKt",
-    "related-products"
+    "related-products",
+    "rich_text_MekBrJ"
   ]
 }
