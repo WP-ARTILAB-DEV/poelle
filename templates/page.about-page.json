@@ -90,6 +90,29 @@
         "logo_item_border": ""
       }
     },
+    "rich_text_67tpbw": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_HCh8MJ": {
+          "type": "heading",
+          "settings": {
+            "text": "Poelle is an affordable luxury fashion brand of modern accessories to\t\t\t\t\t\tfill women lives with inspiration.",
+            "heading_tag": "h4"
+          }
+        }
+      },
+      "block_order": [
+        "heading_HCh8MJ"
+      ],
+      "name": "t:sections.rich_text.presets.rich_text.name",
+      "settings": {
+        "color_scheme": "scheme-3",
+        "separate_section_with_border": true,
+        "content_width": "sm",
+        "text_position": "center",
+        "remove_vertical_spacing": false
+      }
+    },
     "main": {
       "type": "main-page",
       "settings": {
@@ -102,6 +125,7 @@
   "order": [
     "image_with_text_overlay_QHQ8NM",
     "logo_list_fc7APb",
+    "rich_text_67tpbw",
     "main"
   ]
 }
