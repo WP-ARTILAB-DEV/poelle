@@ -12,7 +12,7 @@
     "section_vertical_spacing": "md",
     "modal_color_scheme": "scheme-1",
     "product_rating_color": "#222353",
-    "product_on_sale_accent": "#e32c2b",
+    "product_on_sale_accent": "#222353",
     "product_sold_out_badge_background": "#000000",
     "product_custom_badge_background": "#222353",
     "success_color": "#307a07",
