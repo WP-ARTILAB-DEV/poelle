@@ -49,13 +49,43 @@ Supported variables
           </a>
           <a 
             type="button" 
-            href="https://eu.poelle.com{{ request.path }}{% if request.query_string != blank %}?{{ request.query_string }}{% endif %}"
+            href="https://poelle.eu{{ request.path }}{% if request.query_string != blank %}?{{ request.query_string }}{% endif %}"
             onclick="if (window.location.hostname === new URL(this.href).hostname) event.preventDefault();"
             class="popover__value-option" 
             role="option" 
-            aria-selected="{% if request.host == 'eu.poelle.com' %}true{% else %}false{% endif %}"
+            aria-selected="{% if request.host == 'poelle.eu' %}true{% else %}false{% endif %}"
           >
             Europe
+          </a>
+          <a 
+            type="button" 
+            href="https://poelle.ro{{ request.path }}{% if request.query_string != blank %}?{{ request.query_string }}{% endif %}"
+            onclick="if (window.location.hostname === new URL(this.href).hostname) event.preventDefault();"
+            class="popover__value-option" 
+            role="option" 
+            aria-selected="{% if request.host == 'poelle.ro' %}true{% else %}false{% endif %}"
+          >
+            Romania
+          </a>
+          <a 
+            type="button" 
+            href="https://poelle.de{{ request.path }}{% if request.query_string != blank %}?{{ request.query_string }}{% endif %}"
+            onclick="if (window.location.hostname === new URL(this.href).hostname) event.preventDefault();"
+            class="popover__value-option" 
+            role="option" 
+            aria-selected="{% if request.host == 'poelle.de' %}true{% else %}false{% endif %}"
+          >
+            Germany (Deutschland)
+          </a>
+          <a 
+            type="button" 
+            href="https://poelle.at{{ request.path }}{% if request.query_string != blank %}?{{ request.query_string }}{% endif %}"
+            onclick="if (window.location.hostname === new URL(this.href).hostname) event.preventDefault();"
+            class="popover__value-option" 
+            role="option" 
+            aria-selected="{% if request.host == 'poelle.at' %}true{% else %}false{% endif %}"
+          >
+            Austria (Österreich)
           </a>
           <a 
             type="button" 
