@@ -12,8 +12,36 @@
     "slideshow": {
       "type": "slideshow",
       "blocks": {
+        "image_qMgHhx": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/1_3_resized_aspect_3200x1200_c8583396-483d-478b-9288-fdf6b735c5e7.jpg",
+            "mobile_image": "shopify://shop_images/2_10_corrected_mobile_1200x1600_c68ffe2d-45a2-4919-8300-39f85dcf0b95.jpg",
+            "subheading": "-15% OFF",
+            "title": "Dolce Far Niente Collection",
+            "mobile_text_position": "place-self-center text-center",
+            "desktop_text_position": "sm:place-self-center sm:text-center",
+            "content_max_width": 780,
+            "button_1_text": "View the collection",
+            "button_1_link": "shopify://collections/dolce-far-niente",
+            "button_1_style": "link",
+            "button_1_background": "#ffffff",
+            "button_1_text_color": "#000000",
+            "button_2_text": "",
+            "button_2_link": "",
+            "button_2_style": "outline",
+            "button_2_background": "#ffffff",
+            "button_2_text_color": "#000000",
+            "background": "",
+            "background_opacity": 50,
+            "text_color": "#ffffff",
+            "border_color": "",
+            "gradient_overlay": "linear-gradient(180deg, rgba(54, 54, 54, 0.2), rgba(4, 4, 4, 0.65) 100%)"
+          }
+        },
         "video_cYVVMa": {
           "type": "video",
+          "disabled": true,
           "settings": {
             "video": "shopify://files/videos/IMG_5692.MP4",
             "mobile_video": "shopify://files/videos/IMG_5693.MP4",
@@ -120,6 +148,7 @@
         }
       },
       "block_order": [
+        "image_qMgHhx",
         "video_cYVVMa",
         "image_UrfJQK",
         "image_Y9TKi7",
