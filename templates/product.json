@@ -70,7 +70,7 @@
         "liquid_RaNgMX": {
           "type": "liquid",
           "settings": {
-            "liquid": "{%- if product.tags contains 'Discontinued' -%}\n  <div class=\"poelle-delivery-note\">\n    <span class=\"status-dot discontinued\"></span>\n    No longer available\n  </div>\n{%- elsif product.available and product.inventory_quantity > 0 -%}\n  <div class=\"poelle-delivery-note\">\n    <span class=\"status-dot\"></span>\n    In stock – Delivery in 5 business days\n  </div>\n{%- else -%}\n  <div class=\"poelle-delivery-note\">\n    <span class=\"status-dot pre-order\"></span>\n    Pre Order – Delivery in 14 business days\n  </div>\n{%- endif -%}"
+            "liquid": "{%- if product.tags contains 'Discontinued' -%}\n  <div class=\"poelle-delivery-note\">\n    <span class=\"status-dot discontinued\"></span>\n    No longer available\n  </div>\n{%- elsif product.available and product.selected_or_first_available_variant.inventory_quantity > 0 -%}\n  <div class=\"poelle-delivery-note\">\n    <span class=\"status-dot\"></span>\n    In stock – Delivery in 5 business days\n  </div>\n{%- else -%}\n  <div class=\"poelle-delivery-note\">\n    <span class=\"status-dot pre-order\"></span>\n    Pre Order – Delivery in 14 business days\n  </div>\n{%- endif -%}"
           }
         },
         "buy_buttons": {
