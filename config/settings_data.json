@@ -379,7 +379,9 @@
       ".thumbnail-swatch img {object-fit: cover;}",
       "#more-payment-options-link {display: none;}",
       ".poelle-delivery-note {display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: #333333; margin-bottom: 12px;}",
-      ".status-dot {width: 8px; height: 8px; border-radius: 50%; background-color: #4caf50; display: inline-block;}"
+      ".status-dot {width: 8px; height: 8px; border-radius: 50%; background-color: #4caf50; display: inline-block;}",
+      ".status-dot.discontinued {background-color: grey;}",
+      ".status-dot.pre-order {background-color: orange;}"
     ]
   }
 }
