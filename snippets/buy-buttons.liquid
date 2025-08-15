@@ -40,14 +40,14 @@ Supported variables
         if product.selected_or_first_available_variant == nil
           assign button_disabled = true
           assign button_content = 'product.general.unavailable_button' | t
-        elsif product.selected_or_first_available_variant.available == false
+        elsif product.tags contains 'Discontinued'
           assign button_disabled = true
-          assign button_content = 'product.general.sold_out_button' | t
-        else
-          if product.template_suffix contains 'pre-order'
-            assign button_content = 'product.general.pre_order_button' | t
-          else
+          assign button_content = 'product.general.unavailable_button' | t
+        else 
+          if product.available
             assign button_content = 'product.general.add_to_cart_button' | t
+          else
+            assign button_content = 'product.general.pre_order_button' | t
           endif
         endif
       %}
