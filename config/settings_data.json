@@ -127,20 +127,6 @@
         "disabled": false,
         "settings": {}
       },
-      "17646240911419608881": {
-        "type": "shopify://apps/geolocation-redirects-xapps/blocks/app-embed/99c42a40-4a88-4244-a03e-a752a0b4e07d",
-        "disabled": false,
-        "settings": {
-          "ngr_test_mode": false,
-          "ngr_disable_widget": false,
-          "ngr_force_disable": false,
-          "ngr_auto_once": true,
-          "ngr_auto_once_type": "cookies",
-          "ngr_auto_bots": true,
-          "ngr_auto_foot": false,
-          "ngr_disable_overlay": true
-        }
-      },
       "10180303454817949485": {
         "type": "shopify://apps/geolocation-redirects-xapps/blocks/markets-widget/99c42a40-4a88-4244-a03e-a752a0b4e07d",
         "disabled": false,
@@ -151,6 +137,20 @@
           "ngr_auto_once": true,
           "ngr_auto_once_type": "session",
           "ngr_auto_bots": true
+        }
+      },
+      "17646240911419608881": {
+        "type": "shopify://apps/geolocation-redirects-xapps/blocks/app-embed/99c42a40-4a88-4244-a03e-a752a0b4e07d",
+        "disabled": false,
+        "settings": {
+          "ngr_test_mode": false,
+          "ngr_disable_widget": false,
+          "ngr_force_disable": false,
+          "ngr_auto_once": true,
+          "ngr_auto_once_type": "cookies",
+          "ngr_auto_bots": true,
+          "ngr_auto_foot": true,
+          "ngr_disable_overlay": true
         }
       }
     },
