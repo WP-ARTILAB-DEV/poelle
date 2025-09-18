@@ -35,9 +35,9 @@ Supported variables
       <input type="hidden" {% if variant_picker_block != blank %}disabled{% endif %} name="id" value="{{ product.selected_or_first_available_variant.id }}">
 
       {% if product.selected_or_first_available_variant.inventory_quantity > 0 %}
-        <input type="hidden" name="properties[Order Type]" value="In Stock">
+        <input type="hidden" name="properties[_Order_Type]" value="In Stock">
       {% else %}
-        <input type="hidden" name="properties[Order Type]" value="Pre-Order">
+        <input type="hidden" name="properties[_Order_Type]" value="Pre-Order">
       {% endif %}
 
       {% liquid

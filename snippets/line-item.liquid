@@ -58,6 +58,14 @@ Supported variables
               {%- if property.last == blank or first_character_in_key == '_' -%}
                 {%- continue -%}
               {%- endif -%}
+
+              <li>
+                {%- if property.last contains '/uploads/' -%}
+                  <a href="{{ property.last }}">{{ property.last | split: '/' | last }}</a>
+                {%- else -%}
+                  {{ property.first }}: {{ property.last }}
+                {%- endif -%}
+              </li>
             {%- endfor -%}
           </ul>
         {%- endunless -%}
